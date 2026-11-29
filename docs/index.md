@@ -1,5 +1,7 @@
 # mojo-avro
 
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+
 mojo-avro is an Apache Avro serializer written in [Mojo](https://www.modular.com/mojo).
 The runtime and the code generator are Mojo. They do not wrap libavro or any
 other C, C++, or Rust Avro library.
